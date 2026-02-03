@@ -1,0 +1,78 @@
+ :root {
+   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+   line-height: 1.5;
+   font-weight: 400;
+
+   color-scheme: light dark;
+   color: rgba(255, 255, 255, 0.87);
+   background-color: #083120;
+
+   font-synthesis: none;
+   text-rendering: optimizeLegibility;
+   -webkit-font-smoothing: antialiased;
+   -moz-osx-font-smoothing: grayscale;
+ }
+
+ #get-started {
+   width: 150.31px;
+   height: 50.69px;
+   background-color: #F7C85A;
+   color: black;
+   font-weight: bold;
+   border: none;
+   border-radius: 5px;
+ }
+
+ #watch-video {
+   background-color: #083120;
+   color: rgb(255, 255, 255);
+   font-weight: bold;
+   border: none;
+   border-radius: 5px;
+ }
+
+ #get-started:hover {
+   background-color: #bb9234;
+ }
+
+ #watch-video:hover {
+   border: 1px solid #f5deb3;
+ }
+
+ #watch-video:active {
+   background-color: aliceblue;
+ }
+
+ #get-started:active {
+   background-color: aliceblue;
+ }
+
+ #sign-in {
+   width: 100.31px;
+   height: 35.69px;
+   background-color: #F7C85A;
+   color: black;
+   font-weight: bold;
+   border: none;
+   border-radius: 5px;
+ }
+
+ #sign-in:hover {
+   background-color: #d59604;
+ }
+
+ #sign-in:active {
+   background-color: aliceblue;
+ }
+
+ a {
+   text-decoration: none;
+   color: white;
+ }
+
+ a:hover {
+   color: #F7C85A;
+ }
+ a:active{
+  color: red;
+ }
